@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Metodos_impressao</title>
+</head>
+<body>
+    <h1>Metodos de Metodos_impressao_ feito em HTML</h1>
+    <script>
+        document.write("neno e kika e bellucci_feito em JS")
+    </script>
+    <!-- vamos mesclar os 2 html e JS asimm:-->
+     <script>
+        document.write("<p style='color:#F00'> Neno e kika e Laura_mesclado</p>")
+        document.write("50"-5)// mas ele mesmo assim fez a conta por causa do navegador fica esperto . Em outro navegador nem aparece os numeros
+        // se fosse para fazer o calculo seria assim : document.write(50-5)
+
+     </script>
+     <script>
+        // pra criar variavel em js e mas simples
+        // 1 - nao precisa informa o tipo de dados
+        // 2- basta usara palavra reservada VAR e o nome da variavel
+        var jogadores;
+        var Numeros;
+        // tudo em 1 so linha assim:
+        var jogadores,Numeros;
+
+        
+
+
+     </script>
+     <script>
+        // pg 12 como atribuir valores 
+        var jogadores,vidas,municao;
+
+        jogadores = "bruno";
+        vidas = '3';
+        municao = '100';
+        // veja que e simples e so atribuir =
+        // usamos 3 valores diferentes - String, float e int
+        // o valor que avariavel armazena sempre sera o ultimo que foi atribuido
+        // no momento da declaraçãoa variavel inicialmente  tem o valor indefinido UNDEFINED
+        // aqui declaramos a variavel e ja lhe atribuimos valor
+
+     </script>
+     <script>
+        // agora temos que aprender a imprimir o que esta na variavel
+        // metodo WRITE como ja tinhamos visos
+        var jogadores,vidas,municao;
+
+        jogadores = "bruno";
+        vidas = '3';
+        municao = '100';
+        document.write(jogadores);
+        document.write(vidas);
+        document.write(municao);
+        // naturalmente os valores sao impressos um apos o outro, sem espaço ou quebra de linha.
+        // mas e so usar a TAG <br> que esta resolvido, cada um em sua linha agora
+        ocument.write(jogadores + "<br>");
+        document.write(vidas + "<br>");
+        document.write(municao + "<br>");
+
+     </script>
+     <script>
+        // agora concatenando +
+        var jogadores = "bruno";
+        var vidas = '3';
+        var municao = '100';
+
+        document.write(jogadores);
+        document.write(vidas);
+        document.write(municao);
+        document.write("Nome"+jogadores+"<br>");
+        document.write("vidas"+vidas+"<br>");
+        document.write("munição"+municao+"<br>");
+        
+     </script>
+     <script>
+        // agora vamos concatenar + com uma soma dentro da string
+        var jogadores = "bruno";
+        var vidas = '3';
+        var municao = '100';
+        var pontos = 0;
+
+
+        document.write(jogadores);
+        document.write(vidas);
+        document.write(municao);
+        document.write("Nome"+jogadores+"<br>");
+        document.write("vidas"+vidas+"<br>");
+        document.write("munição"+municao+"<br>");
+        document.write("Pontos"+(pontos+(vidas*100))+"<br>"); // concatenar
+
+     </script>
+     <script>
+        // vamos incrementar CSS inline diretamente no HTML para formatar  o valor das variaveis
+        var jogadores = "bruno";
+        var vidas = '3';
+        var municao = '100';
+        var pontos = 0;
+
+
+
+        document.write("Nome: <span style='color:#F00'>" + jogadores + "</span><br>");
+        document.write("vidas: <span style='color:#F00'>" + vidas +"</span><br>");
+        document.write("munição <span style='color:#F00'>" +municao +"</span><br>");
+        document.write("Pontos<span style='color:#F00'>"+(pontos+(vidas*100))+"</span><br>");
+        //pg 14
+//-----------------------------------------------------
+      // pg 16
+      // const
+      // em vez de usar o VAR e so usar CONST
+      // apenas o nome ja diz tudo , NAO MUDA O VALOR ATRIBUIDO
+      /***
+       * exemplo
+       * <script>
+       *    const max = 10;
+       *    const min = 5;
+       * doccument.write(max+<"br"> +min);
+       * <script>
+       * 
+       * 
+// console.log()
+// pra testar variaveis
+
+      */
+     num = 20+30;
+     console.log(num);
+
+// caixa de mensagem
+// para colher dados do usuario
+// existe 3 tipos -> ALERT - PROMPT - CONFIRM
+
+//PG17
+// ALERT
+
+alert("Laura e kikinha");
+
+// PROMPT
+// aqui possibilita a entrada de texto, permitindoo que seja coletado DADOS EXTERNOS e passado para uma VARIAVEL
+// 
+
+let nomeC;
+nomeC=prompt("digite seu apelido","diga seu nome aqui");
+document.write(nomeC);
+// criamos a variavel nomeC , como nao colocamos nenhum valor por padrao esta defindo undefined
+// em seguida usamos o metodo prompt para armazenaro dado
+
+// CONFIRM
+// sua funcionalidade mais importante e o retorno, caso seja OK a caixa retorna
+// true e caso clicado CANCELA retorna false
+// 
+var opc;
+opc=confirm("deseja continuar");
+document.write(opc);
+
+// ESTRUTURA DE DECISAO
+// IF (se)
+// ELSE (se nao)
+
+// sua sintaxe ->  if (teste logica){
+   // comando a serem executados se o teste for VERDADEIRO
+   // } else {
+   
+//    }
+
+
+
+/* operador
+> - < - >= - <= - != - ==
+maior - menor - maior igual - mennor igual - diferente - igualdade
+10>5 - 5<10 - 10 >= 10 - 10 <= 10 - 1 != 2 - 1 === 1
+*/
+var vida=3;
+      if (vida > 2) {
+         console.log("jogador na pista");
+         
+      } else if(vidas == 2){
+         document.write("jogador quase casado casado")
+      } else if(vidas == 1){
+         document.write("jogador noivo")
+      } else {
+         console.log("jogador abatido ")
+         
+      }
+     
+     </script>
+    
+</body>
+</html>

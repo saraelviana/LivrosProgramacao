@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Operadores logicos</title>
+</head>
+<body>
+    <h1>operadores logicos</h1>
+    <script>
+        var energia=100; //  declarou a variavel
+        var velocidade; // aqui so declarou a variavel
+        if (energia>80 && energia<=100) {
+            document.write("energia cara pacas mane");
+            velocidade=100;
+            
+        } else if(energia > 60 && energia< 81) {
+            console.log("energia esta boa");
+            velocidade=80;
+        } else if (energia>40 && energia <61) {
+            document.write("energia top, aproveita")
+            velocidade=60;
+            
+        } else if (energia>20 && energia <21) {
+            document.write("energia top super mega , aproveita")
+            velocidade=40;
+        }else if (energia>1 && energia <21) {
+            document.write("energia top, so uese")
+            velocidade=20;
+            
+        }else{
+            document.write("jogador morto");
+            velocidade=0;
+
+            
+        }
+
+    </script>
+    <!-- pg 24 12-02-->
+    
+</body>
+</html>
